@@ -28,7 +28,9 @@ see also (http://mathworld.wolfram.com/CrossProduct.html)
 
 Dot Product :
 
-`dot vAB vAC`
-`dot (normalize vAB) (normalize vAC)`
+```
+dot vAB vAC
+dot (normalize vAB) (normalize vAC)
+```
 
 see also : 
