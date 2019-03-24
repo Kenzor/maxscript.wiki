@@ -16,15 +16,13 @@ Vector Normalization : length vector = 1.0
 
 `normalize vAB`
 
-see also : [Eric W. Weisstein. From MathWorld–A Wolfram Web Resource.]
-(http://mathworld.wolfram.com/NormalizedVector.html)
+see also (http://mathworld.wolfram.com/NormalizedVector.html)
 
 Cross Product :
 
 `cross vAB vAC`
 
-see also : [Eric W. Weisstein. From MathWorld–A Wolfram Web Resource.]
-(http://mathworld.wolfram.com/CrossProduct.html)
+see also (http://mathworld.wolfram.com/CrossProduct.html)
 
 Dot Product :
 
