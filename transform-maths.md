@@ -1,19 +1,18 @@
 # transform maths
 
-[Original cgsociety thread](https://forums.cgsociety.org/t/geometrical-calculations-points-lines-planes-intersections-distances-angles/)
+see the [Original cgsociety thread](https://forums.cgsociety.org/t/geometrical-calculations-points-lines-planes-intersections-distances-angles/) for more info
 
 Let’s say that you have 4 points:
-pA=[ax,ay,az]
-pB=[bx,by,bz]
-pC=[cx,cy,cz]
-pD=[dx,dy,dz]
+* pA=[ax,ay,az]
+* pB=[bx,by,bz]
+* pC=[cx,cy,cz]
+* pD=[dx,dy,dz]
 With these points you can define a vector, a line, a plane.
 
-Vector:
-
-vAB=pB-pA
-vAC=pC-pA
-vCD=pD-pC
+Vectors
+* vAB=pB-pA
+* vAC=pC-pA
+* vCD=pD-pC
 
 Vector Normalization : length vector = 1.0
 
