@@ -1,15 +1,14 @@
-# transform maths
-
-see the [Original cgsociety thread](https://forums.cgsociety.org/t/geometrical-calculations-points-lines-planes-intersections-distances-angles/) for more info
+See the [Original cgsociety thread](https://forums.cgsociety.org/t/geometrical-calculations-points-lines-planes-intersections-distances-angles/) for more info
 
 Let’s say that you have 4 points:
 * pA=[ax,ay,az]
 * pB=[bx,by,bz]
 * pC=[cx,cy,cz]
 * pD=[dx,dy,dz]
+
 With these points you can define a vector, a line, a plane.
 
-Vectors
+# Vectors
 * vAB=pB-pA
 * vAC=pC-pA
 * vCD=pD-pC
