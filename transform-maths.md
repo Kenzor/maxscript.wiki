@@ -1,4 +1,7 @@
-# transform maths 
+# transform maths
+
+[Original cgsociety thread](https://forums.cgsociety.org/t/geometrical-calculations-points-lines-planes-intersections-distances-angles/)
+
 Let’s say that you have 4 points:
 pA=[ax,ay,az]
 pB=[bx,by,bz]
